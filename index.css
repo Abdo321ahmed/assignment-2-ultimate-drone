@@ -1,0 +1,1056 @@
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-size: 16px;
+}
+
+body {
+  background: #ffffff;
+  color: #333333;
+  font-family: Exo, sans-serif;  
+  font-size: 16px;
+  line-height: 24px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ------------------------------------------------------------
+   2. Shared helpers
+   ------------------------------------------------------------ */
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-head {
+  margin-bottom: 64px;
+  text-align: center;
+}
+
+.section-title {
+  margin-bottom: 16px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+
+.section-sub {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+
+/* ------------------------------------------------------------
+   3. Header / navbar
+   ------------------------------------------------------------ */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: #f5f3ff;
+  border-bottom: 1px solid #ddd6ff;
+}
+
+.nav {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.nav-inner {
+  overflow: hidden;
+}
+
+.brand {
+  float: left;
+}
+
+.brand-logo {
+  position: relative;
+  float: left;
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+  background: #8e51ff;
+  border-radius: 8px;
+}
+
+.brand-name {
+  float: left;
+  margin-top: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.nav-menu {
+  float: right;
+  margin-top: 8px;
+  padding-right: 48px;
+}
+
+.nav-list > div {
+  float: left;
+  margin-left: 32px;
+}
+
+.nav-list > div:first-child {
+  margin-left: 0;
+}
+
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #333333;
+}
+
+.nav-link-active {
+  padding-bottom: 2px;
+  color: #7f22fe;
+  border-bottom: 2px solid #7f22fe;
+}
+
+
+/* ------------------------------------------------------------
+   4. Hero
+   ------------------------------------------------------------ */
+
+.hero {
+  height: 900px;
+  padding: 176px 0 96px;
+}
+
+.hero .container {
+  padding-top: 42px;
+}
+
+.hero-grid {
+  overflow: hidden;
+}
+
+.hero-media-col {
+  float: left;
+  width: 584px;
+}
+
+.hero-info {
+  float: right;
+  width: 584px;
+}
+
+.hero-card {
+  position: relative;
+  padding: 20px;
+  border: 2px solid rgba(153, 161, 175, 0.3);
+  border-radius: 24px;
+}
+
+.hero-img-box {
+  width: 540px;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.hero-img {
+  display: block;
+  width: 540px;
+  margin-top: -20px;
+}
+
+.hero-discount {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  padding: 4px 12px;
+  background: #8e51ff;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  border-radius: 9999px;
+}
+
+/* --- the text column --- */
+.hero-info-top {
+  margin-bottom: 32px;
+}
+
+.hero-tags {
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.tag {
+  float: left;
+  padding: 4px 12px;
+  background: #a684ff;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  border-radius: 9999px;
+}
+
+.tag + .tag {
+  margin-left: 12px;
+}
+
+.hero-title {
+  margin-bottom: 16px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+.hero-desc {
+  font-size: 20px;
+  line-height: 32.5px;
+}
+
+/* --- price --- */
+.hero-price-block {
+  margin-bottom: 32px;
+}
+
+.hero-price-row {
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.price-now {
+  float: left;
+  margin-right: 16px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+}
+
+.price-old {
+  float: left;
+  margin-top: 4px;
+  margin-right: 16px;
+  font-size: 24px;
+  line-height: 32px;
+  text-decoration: line-through;
+}
+
+.price-save {
+  float: left;
+  margin-top: 6px;
+  padding: 4px 12px;
+  background: #ffe2e2;
+  color: #e7000b;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  border-radius: 9999px;
+}
+
+.instalments {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* --- the two big buttons --- */
+.btn {
+  font-size: 18px;
+  text-align: center;
+  border-radius: 9999px;
+}
+
+.btn-primary {
+  height: 60px;
+  line-height: 60px;
+  padding: 0 32px;
+  background: #8e51ff;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-outline {
+  height: 64px;
+  line-height: 60px;
+  padding: 0 32px;
+  border: 2px solid #d1d5dc;
+  font-weight: 600;
+}
+
+.btn + .btn {
+  margin-top: 16px;
+}
+
+
+/* ------------------------------------------------------------
+   5. Key features
+   ------------------------------------------------------------ */
+
+.features {
+  padding: 80px 0;
+  background: rgba(245, 243, 255, 0.8);
+}
+
+.feature-grid {
+  height: 837.6px;
+}
+
+.feature-card {
+  float: left;
+  width: 394.667px;
+  height: 406.8px;
+  margin-right: 24px;
+  margin-bottom: 24px;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #ede9fe;
+  border-radius: 24px;
+}
+
+.card-end {
+  margin-right: 0;
+}
+
+.card-row-end {
+  margin-bottom: 0;
+}
+
+.feature-icon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  border-radius: 16px;
+}
+
+.feature-icon-violet {
+  background: #ede9fe;
+}
+
+.feature-icon-cyan {
+  background: #cefafe;
+}
+
+.feature-icon-emerald {
+  background: #d0fae5;
+}
+
+.feature-icon-orange {
+  background: #ffedd4;
+}
+
+.feature-icon-sky {
+  background: #dff2fe;
+}
+
+.feature-icon-rose {
+  background: #ffe4e6;
+}
+
+.feature-label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.feature-label-violet {
+  color: #8e51ff;
+}
+
+.feature-label-cyan {
+  color: #0092b8;
+}
+
+.feature-label-emerald {
+  color: #009966;
+}
+
+.feature-label-orange {
+  color: #f54a00;
+}
+
+.feature-label-sky {
+  color: #0084d1;
+}
+
+.feature-label-rose {
+  color: #ec003f;
+}
+
+.feature-title {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.feature-text {
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.feature-value {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #eee9f5;
+}
+
+.value-big {
+  display: block;
+  margin-bottom: 2.4px;
+  color: #6b4ea0;
+  font-size: 25.6px;
+  font-weight: 800;
+  line-height: 38.4px;
+}
+
+.value-small {
+  display: block;
+  color: #777777;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.banner {
+  overflow: hidden;
+  margin-top: 48px;
+  padding: 40px;
+  background: #7f22fe;
+  color: #ffffff;
+  border-radius: 24px;
+}
+
+.banner-text {
+  float: left;
+}
+
+.banner-kicker {
+  margin-bottom: 8px;
+  color: #ddd6ff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.banner-title {
+  margin-bottom: 8px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.banner-desc {
+  color: #ede9fe;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.banner-link {
+  float: right;
+  margin-top: 22px;
+  padding: 16px 28px;
+  background: #ffffff;
+  color: #7008e7;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  border-radius: 9999px;
+}
+
+
+/* ------------------------------------------------------------
+   6. Reviews
+   ------------------------------------------------------------ */
+
+.reviews {
+  padding: 80px 0;
+}
+
+.reviews-grid {
+  overflow: hidden;
+}
+
+.reviews-aside {
+  float: left;
+  width: 378.667px;
+}
+
+.reviews-list {
+  float: left;
+  width: 805.333px;
+  margin-left: 48px;
+}
+
+.rating-card {
+  padding: 32px;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 24px;
+}
+
+.rating-top {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.rating-score {
+  margin-bottom: 8px;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 60px;
+}
+
+.rating-stars {
+  height: 20px;
+  margin-bottom: 8px;
+}
+
+.star-20 {
+  float: left;
+  width: 25px;
+  height: 20px;
+}
+
+.star-20 + .star-20 {
+  margin-left: 4px;
+}
+
+.star-20:first-child {
+  margin-left: 84.85px;
+}
+
+.rating-count {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.rating-row {
+  overflow: hidden;
+  margin-bottom: 16px;
+  font-size: 0;
+  line-height: 0;
+}
+
+.rating-row-end {
+  margin-bottom: 0;
+}
+
+.rating-label {
+  float: left;
+  width: 24px;
+  margin-right: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.rating-track {
+  float: left;
+  width: 214.666px;
+  height: 12px;
+  margin-top: 4px;
+  background: #e5e7eb;
+  border-radius: 9999px;
+}
+
+.rating-bar {
+  height: 12px;
+  background: #f0b100;
+  border-radius: 9999px;
+}
+
+.rating-percent {
+  float: left;
+  width: 48px;
+  margin-left: 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.rating-footer {
+  overflow: hidden;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #d1d5dc;
+}
+
+.rating-stat {
+  float: left;
+  width: 147.333px;
+  text-align: center;
+}
+
+.rating-stat-second {
+  margin-left: 16px;
+}
+
+.rating-stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.rating-stat-label {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* --- one review --- */
+.review-card {
+  margin-bottom: 24px;
+  padding: 32px;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+}
+
+.review-head {
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.reviewer {
+  float: left;
+}
+
+.reviewer-img {
+  float: left;
+  width: 56px;
+  height: 56px;
+  margin-top: 10px;
+  margin-right: 16px;
+  border: 2px solid #a684ff;
+  border-radius: 50%;
+}
+
+.reviewer-info {
+  float: left;
+}
+
+.reviewer-name {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.reviewer-role {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.reviewer-stars {
+  overflow: hidden;
+  height: 20px;
+  margin-top: 4px;
+}
+
+.star-14 {
+  float: left;
+  width: 17.5px;
+  height: 14px;
+  margin-top: 3px;
+}
+
+.star-14 + .star-14 {
+  margin-left: 4px;
+}
+
+.reviewer-score {
+  float: left;
+  margin-left: 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.review-meta {
+  float: right;
+  text-align: right;
+}
+
+.verified {
+  padding: 4px 12px;
+  background: #ede9fe;
+  color: #5d0ec0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  border-radius: 9999px;
+}
+
+.review-date {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.review-text {
+  margin-bottom: 16px;
+  font-size: 18px;
+  line-height: 29.25px;
+}
+
+.reviews-more {
+  padding-top: 32px;
+  text-align: center;
+}
+
+.btn-load {
+  display: inline-block;
+  padding: 12px 32px;
+  background: #8e51ff;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  border: 2px solid #8e51ff;
+  border-radius: 9999px;
+}
+
+
+/* ------------------------------------------------------------
+   7. Related products
+   ------------------------------------------------------------ */
+
+.related {
+  padding: 80px 0;
+  background: rgba(245, 243, 255, 0.8);
+}
+
+.product-grid {
+  height: 432px;
+}
+
+.product-card {
+  float: left;
+  width: 284px;
+  height: 432px;
+  margin-right: 32px;
+  padding: 24px;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+}
+
+.product-card.card-end {
+  margin-right: 0;
+}
+
+.product-media {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.product-img-box {
+  width: 232px;
+  height: 192px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.product-img {
+  display: block;
+  width: 232px;
+  margin-top: -20px;
+}
+
+.product-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 12px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  border-radius: 9999px;
+}
+
+.product-tag-teal {
+  background: #00bba7;
+}
+
+.product-tag-green {
+  background: #00c950;
+}
+
+.product-tag-cyan {
+  background: #00b8db;
+}
+
+.product-tag-orange {
+  background: #ff6900;
+}
+
+.product-title {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.product-desc {
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.product-foot {
+  overflow: hidden;
+}
+
+.product-price {
+  float: left;
+  margin-top: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.btn-small {
+  float: right;
+  padding: 8px 16px;
+  background: #8e51ff;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  border-radius: 9999px;
+}
+
+.related-more {
+  margin-top: 48px;
+  text-align: center;
+}
+
+.btn-viewall {
+  display: inline-block;
+  padding: 16px 32px;
+  color: #7008e7;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  border: 2px solid #7f22fe;
+  border-radius: 9999px;
+}
+
+
+/* ------------------------------------------------------------
+   8. Footer
+   ------------------------------------------------------------ */
+
+.footer {
+  padding: 64px 0 32px;
+  background: #101828;
+  color: #ffffff;
+}
+
+.footer-grid {
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+
+.footer-col {
+  float: left;
+  width: 284px;
+  margin-right: 32px;
+}
+
+.footer-col.card-end {
+  margin-right: 0;
+}
+
+.footer-brand {
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.footer-logo {
+  position: relative;
+  float: left;
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+  background: #7f22fe;
+  border-radius: 8px;
+}
+
+.footer-name {
+  float: left;
+  margin-top: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.footer-about {
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.footer-social {
+  overflow: hidden;
+}
+
+.social {
+  position: relative;
+  float: left;
+  width: 40px;
+  height: 40px;
+  margin-right: 16px;
+  background: #1e2939;
+  border-radius: 8px;
+}
+
+.social-end {
+  margin-right: 0;
+}
+
+.footer-heading {
+  margin-bottom: 24px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.footer-list > div {
+  margin-bottom: 12px;
+  color: #99a1af;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.footer-list > div:last-child {
+  margin-bottom: 0;
+}
+
+.footer-bottom {
+  overflow: hidden;
+  padding-top: 32px;
+  border-top: 1px solid #1e2939;
+}
+
+.copyright {
+  float: left;
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.payments {
+  float: right;
+}
+
+.payment-option {
+  float: left;
+  margin-right: 24px;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+.payment-option:last-child {
+  margin-right: 0;
+}
+
+.pay {
+  display: block;
+  height: 16px;
+}
+
+
+/* ------------------------------------------------------------
+   9. Icons
+   ------------------------------------------------------------ */
+
+.icon-logo {
+  position: absolute;
+  top: 11px;
+  left: 8.75px;
+  width: 22.5px;
+  height: 18px;
+}
+
+.icon-gap {
+  width: 22.5px;
+  height: 18px;
+  margin-right: 12px;
+  position: relative;
+  top: 3px;
+}
+
+.icon-feature {
+  position: absolute;
+  top: 16.8px;
+  left: 14px;
+  width: 28px;
+  height: 22.4px;
+}
+
+.icon-arrow {
+  width: 20px;
+  height: 16px;
+  margin-left: 12px;
+  position: relative;
+  top: 3px;
+}
+
+.icon-social {
+  position: absolute;
+  top: 12px;
+  left: 10px;
+  width: 20px;
+  height: 16px;
+}
+
+
+/* ------------------------------------------------------------
+   10. Colours
+   ------------------------------------------------------------ */
+
+.text-violet-500 {
+  color: #8e51ff;
+}
+
+.text-violet-600 {
+  color: #7f22fe;
+}
+
+
+/* ============================================================
+   11. EXTRA PROPERTIES - not studied yet
+   ------------------------------------------------------------
+  ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+.feature-label {
+  text-transform: uppercase;
+}
+
+.feature-label {
+  letter-spacing: 0.7px;
+}
+
+.feature-card {
+  box-shadow: 0 10px 30px rgba(50, 35, 80, 0.05);
+}
